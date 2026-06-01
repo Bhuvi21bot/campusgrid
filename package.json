@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "@vercel/speed-insights": "^2.0.0",
     "mongodb": "^7.1.0"
   }
 }
